@@ -274,3 +274,13 @@ EXCEPTION
 END;
 ```
 **Output:**  
+
+
+
+The program should update employee salaries and display a message, or it should display an error message if no data is found.
+<img width="288" height="114" alt="image" src="https://github.com/user-attachments/assets/8dc1087d-dee5-4576-b827-4446a151d0fa" />
+
+---
+
+## RESULT
+Thus, the program successfully executed and displayed employee details using a cursor. 
