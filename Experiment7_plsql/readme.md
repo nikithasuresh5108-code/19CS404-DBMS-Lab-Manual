@@ -198,5 +198,5 @@ BEGIN
 END;
 /
 ```
-## OUTPUT:
+## OUTPUT: 
 <img width="555" height="187" alt="image" src="https://github.com/user-attachments/assets/5777c10e-f891-4153-8ba8-b1e1d9a6537e" />
